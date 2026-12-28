@@ -6,3 +6,5 @@
 backend/data/*.db
 
 backend/.venv_new/
+
+*.db
