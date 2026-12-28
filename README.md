@@ -1,5 +1,7 @@
 # Anaya — Voice of Bharat
 
+**[Demo docs](docs/progress/2026-11-04-demo-script.md)** · **Try locally:** [3-minute setup](#running-locally) (no hosted demo yet)
+
 Anaya is a voice-first AI health-access companion that lets callers speak naturally in 10+ Indian languages. She gathers symptoms through a short clarifying conversation, shares general guidance, escalates emergencies, and hands off to a clinic when needed.
 
 ## Stack
